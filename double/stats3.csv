@@ -1,0 +1,6 @@
+episode_lengths,episode_rewards,episode_trap,epiode_crash_reason,episode_average_speed,episode_distance,episode_crash
+50.0,8.39874201689403,0.0,"[False, False, False, False]",10.666666666666664,533.3333333333333,0.0
+50.0,7.783903527619407,0.0,"[False, False, False, False]",10.704438310415316,535.2219155207658,0.0
+50.0,7.458351228122105,0.0,"[False, False, False, False]",10.609523809523807,530.4761904761904,0.0
+50.0,7.889233261078398,0.0,"[False, False, False, False]",10.692958673202194,534.6479336601096,0.0
+50.0,8.196924269629315,0.0,"[False, False, False, False]",10.655111157246665,532.7555578623333,0.0

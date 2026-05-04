@@ -1,0 +1,28 @@
+\begin{table*}[t]
+\centering
+\caption{Testing result comparison (mean $\pm$ std).}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{l c c c c c c c}
+\hline
+Method &
+\thead{Accumulated\\Reward} &
+\thead{Average\\Speed [m/s]} &
+\thead{Travel\\Distance [m]} &
+\thead{Success Rate\\(trap) [\%]} &
+\thead{Road Excursion\\Rate [\%]} &
+\thead{Minimum\\TTC [s]} &
+\thead{Minimum\\Headway [m]} \\
+\hline
+DQN & $17.71 \pm 10.19$ & $10.90 \pm 2.38$ & $540.43 \pm 126.75$ & $66 \pm 48$ & $2 \pm 14$ & $17.05 \pm 16.35$ & $9.66 \pm 2.45$ \\[5pt]
+Dueling DQN & $32.23 \pm 2.03$ & $13.39 \pm 0.29$ & $669.41 \pm 14.72$ & $100 \pm 0$ & $0 \pm 0$ & $17.22 \pm 11.32$ & $3.62 \pm 1.43$ \\[5pt]
+Double DQN & $7.99 \pm 0.72$ & $10.65 \pm 0.04$ & $532.66 \pm 1.85$ & $0 \pm 0$ & $0 \pm 0$ & $38.37 \pm 14.56$ & $11.18 \pm 0.00$ \\[5pt]
+\hdashline
+h\mbox{-}DQN & $6.62 \pm 0.73$ & $9.96 \pm 0.56$ & $497.95 \pm 28.06$ & $0 \pm 0$ & $0 \pm 0$ & $10.33 \pm 4.57$ & $11.10 \pm 0.51$ \\[5pt]
+HIRO & $-0.49 \pm 5.39$ & $6.24 \pm 2.90$ & $234.58 \pm 76.05$ & $0 \pm 0$ & $0 \pm 0$ & $9.19 \pm 9.67$ & $9.67 \pm 3.61$ \\[5pt]
+w/o Critic & $9.48 \pm 16.31$ & $11.83 \pm 1.10$ & $481.07 \pm 177.99$ & $40 \pm 49$ & $28 \pm 45$ & $9.98 \pm 9.25$ & $7.50 \pm 3.85$ \\[5pt]
+\textbf{Ours} & $\mathbf{33.66 \pm 9.76}$ & $\mathbf{14.10 \pm 0.42}$ & $\mathbf{676.31 \pm 107.70}$ & $\mathbf{98 \pm 14}$ & $\mathbf{10 \pm 30}$ & $\mathbf{2.98 \pm 3.18}$ & $\mathbf{1.69 \pm 0.67}$ \\[5pt]
+\hline
+\end{tabular}%
+}
+\label{tab:result_comparison}
+\end{table*}
